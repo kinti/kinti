@@ -4,7 +4,7 @@
 
 I work on web accessibility, front-end development and technical GEO. Building for the web since 2003, from Galicia, Spain.
 
-[Website & writing](https://jquin.net/) · [achander.com.es](https://achander.com/) · [Contact](https://jquin.net/contacto/) · [Work](https://maismedia.com)
+[Website & writing](https://jquin.net/) · [achander.com](https://achander.com/) · [Contact](https://jquin.net/contacto/) · [Work](https://maismedia.com)
 
 ## What I'm building
 
