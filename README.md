@@ -28,7 +28,7 @@ For professional collaboration, [get in touch](https://jquin.net/contacto/).
 
 ## En español
 
-Trabajo en accesibilidad web, desarrollo front-end y SEO técnico. Desarrollo a11y-toolkit y a11y.es, y comparto herramientas de código abierto desde Galicia.
+Trabajo en accesibilidad web, desarrollo front-end y SEO técnico. Desarrollo Achander.com, y comparto herramientas de código abierto desde Galicia.
 
 Me interesa hacer más fácil la detección de barreras y la documentación de los resultados, con una revisión humana que tenga en cuenta la experiencia de uso.
 
